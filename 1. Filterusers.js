@@ -13,7 +13,7 @@ const users = [
     if (name) {
       result = users.filter(u =>
         u.name.toLowerCase() === name.toLowerCase()
-      );
+      );-
     }
   
     res.json(result);
